@@ -1,0 +1,7 @@
+package br.com.falves.domain.movimentacao;
+
+public enum TipoMovimentacao {
+    ENTRADA,
+    SAIDA,
+    INVESTIMENTO
+}
